@@ -78,7 +78,7 @@ int main() {
     printf("Codigo: %s\n", codigo2);
     printf("Nome: %s\n", cidade2);
     printf("Populacao: %d\n", populacao2);
-    printf("Area: %.2f km\n", area2);
+    printf("Area: %.2f kmg\n", area2);
     printf("PIB: R$ %.2f\n", pib2);
     printf("Numero de pontos turisticos: %d\n", pontosTuristicos2);
     printf("Densidade demografica: %.2f hab/km²\n", densidade2);
